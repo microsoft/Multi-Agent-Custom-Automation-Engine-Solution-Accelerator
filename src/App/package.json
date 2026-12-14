@@ -20,7 +20,7 @@
     "react-dom": "^18.3.1",
     "react-markdown": "^10.1.0",
     "react-redux": "^9.2.0",
-    "react-router-dom": "^7.18.1",
+    "react-router-dom": "^7.18.3",
     "rehype-prism": "^2.3.3",
     "remark-gfm": "^4.0.1",
     "web-vitals": "^2.1.4"
@@ -72,6 +72,7 @@
     "vitest": "^4.1.11"
   },
   "overrides": {
+    "cross-spawn": "7.1.2",
     "minimatch": "3.1.5",
     "vite": "7.3.7",
     "mdast-util-to-hast": "13.2.1",
