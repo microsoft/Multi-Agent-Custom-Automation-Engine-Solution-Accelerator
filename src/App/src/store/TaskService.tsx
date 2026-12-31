@@ -97,7 +97,9 @@ export class TaskService {
    */
   static generateSessionId(): string {
     const timestamp = new Date().getTime();
-    const random = Math.floor(Math.random() * 10000);
+    const randomArray = new Uint32Array(1);
+    globalThis.crypto.getRandomValues(randomArray);
+    const random = randomArray[0] % 10000;
     return `sid_${timestamp}_${random}`;
   }
   /**

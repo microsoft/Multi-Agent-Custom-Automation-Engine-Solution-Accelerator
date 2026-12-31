@@ -1,0 +1,25 @@
+name: Node.js
+
+on:
+  push:
+    paths:
+      - 'src/App/**'
+      - '.github/workflows/node.js.yml'
+  pull_request:
+    paths:
+      - 'src/App/**'
+      - '.github/workflows/node.js.yml'
+
+jobs:
+  setup-node:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js environment
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: src/App/package-lock.json
